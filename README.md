@@ -204,10 +204,10 @@ tmpfs           1.6G   12K  1.6G   1% /run/user/1001
 ## 最近活动（jamesgeorge007/github-activity-readme）
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#4](https://github.com/yansheng836/bilibili-43369/pull/4) in [yansheng836/bilibili-43369](https://github.com/yansheng836/bilibili-43369)
-2. ❌ Closed PR [#3](https://github.com/yansheng836/bilibili-43369/pull/3) in [yansheng836/bilibili-43369](https://github.com/yansheng836/bilibili-43369)
-3. ❌ Closed PR [#1](https://github.com/yansheng836/bilibili-43369/pull/1) in [yansheng836/bilibili-43369](https://github.com/yansheng836/bilibili-43369)
-4. ❗ Opened issue [#110401](https://github.com/anthropics/claude-code/issues/110401) in [anthropics/claude-code](https://github.com/anthropics/claude-code)
-5. 🗣 Commented on [#13256](https://github.com/ruanyf/weekly/issues/13256#issuecomment-6840736997) in [ruanyf/weekly](https://github.com/ruanyf/weekly)
+1. 🗣 Commented on [#1](https://github.com/yansheng836/hero-skin-lol-image/issues/1#issuecomment-7090076310) in [yansheng836/hero-skin-lol-image](https://github.com/yansheng836/hero-skin-lol-image)
+2. 🔒 Closed issue [#1](https://github.com/yansheng836/hero-skin-lol-image/issues/1) in [yansheng836/hero-skin-lol-image](https://github.com/yansheng836/hero-skin-lol-image)
+3. ❌ Closed PR [#4](https://github.com/yansheng836/bilibili-43369/pull/4) in [yansheng836/bilibili-43369](https://github.com/yansheng836/bilibili-43369)
+4. ❌ Closed PR [#3](https://github.com/yansheng836/bilibili-43369/pull/3) in [yansheng836/bilibili-43369](https://github.com/yansheng836/bilibili-43369)
+5. ❌ Closed PR [#1](https://github.com/yansheng836/bilibili-43369/pull/1) in [yansheng836/bilibili-43369](https://github.com/yansheng836/bilibili-43369)
 <!--END_SECTION:activity-->
 
