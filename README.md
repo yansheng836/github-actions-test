@@ -204,10 +204,10 @@ tmpfs           1.6G   12K  1.6G   1% /run/user/1001
 ## 最近活动（jamesgeorge007/github-activity-readme）
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3](https://github.com/yansheng836/ai-model-news/pull/3#issuecomment-8023451742) in [yansheng836/ai-model-news](https://github.com/yansheng836/ai-model-news)
-2. ❌ Closed PR [#3](https://github.com/yansheng836/ai-model-news/pull/3) in [yansheng836/ai-model-news](https://github.com/yansheng836/ai-model-news)
-3. ℹ️ Labeled issue [#444](https://github.com/tall-1997/OpenMinis-Linux/issues/444) in [tall-1997/OpenMinis-Linux](https://github.com/tall-1997/OpenMinis-Linux)
-4. ❗ Opened issue [#444](https://github.com/tall-1997/OpenMinis-Linux/issues/444) in [tall-1997/OpenMinis-Linux](https://github.com/tall-1997/OpenMinis-Linux)
-5. 🗣 Commented on [#414](https://github.com/tall-1997/OpenMinis-Linux/issues/414#issuecomment-7304934245) in [tall-1997/OpenMinis-Linux](https://github.com/tall-1997/OpenMinis-Linux)
+1. 🚀 Published release [v1.2 支持PG10-PG19](https://github.com/yansheng836/pg_collect_pgsa/releases/tag/v1.2) in [yansheng836/pg_collect_pgsa](https://github.com/yansheng836/pg_collect_pgsa)
+2. 🗣 Commented on [#3](https://github.com/yansheng836/ai-model-news/pull/3#issuecomment-8023451742) in [yansheng836/ai-model-news](https://github.com/yansheng836/ai-model-news)
+3. ❌ Closed PR [#3](https://github.com/yansheng836/ai-model-news/pull/3) in [yansheng836/ai-model-news](https://github.com/yansheng836/ai-model-news)
+4. ℹ️ Labeled issue [#444](https://github.com/tall-1997/OpenMinis-Linux/issues/444) in [tall-1997/OpenMinis-Linux](https://github.com/tall-1997/OpenMinis-Linux)
+5. ❗ Opened issue [#444](https://github.com/tall-1997/OpenMinis-Linux/issues/444) in [tall-1997/OpenMinis-Linux](https://github.com/tall-1997/OpenMinis-Linux)
 <!--END_SECTION:activity-->
 
